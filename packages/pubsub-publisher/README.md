@@ -1,9 +1,9 @@
-# @anchan828/nest-cloud-run-pubsub-publisher
+# @anchan828/nest-cloud-run-queue-pubsub-publisher
 
 ## Install
 
 ```shell
-npm i @anchan828/nest-cloud-run-pubsub-publisher
+npm i @anchan828/nest-cloud-run-queue-pubsub-publisher
 ```
 
 ## Usage
